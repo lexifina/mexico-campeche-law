@@ -1,0 +1,21 @@
+{
+ "corpus": "mx/campeche/acts",
+ "path": "mexico/campeche/acts",
+ "acts": 143,
+ "future_branch": "futuro",
+ "publisher": "Suprema Corte de Justicia de la Nación, Legislación (legislacion.scjn.gob.mx)",
+ "name": "Campeche",
+ "code": "MX-CAM",
+ "language": "es",
+ "coverage": "143 acts, 841 dated versions from 1917-07-08 to 2026-10-14",
+ "history": "in-force",
+ "history_from": "1917-07-08",
+ "record_to": "2026-10-30",
+ "checked_on": "2026-10-30",
+ "record_note": "Publisher: Suprema Corte de Justicia de la Nación, Legislación (legislacion.scjn.gob.mx).",
+ "in_force_trailer": "In-force",
+ "citation": {
+  "file": "([^/]+)/art-0*([0-9]+)\\.md",
+  "cites": "[Aa]rt(í|i)?(culo|\\.)? ?{n}([^0-9]|$)"
+ }
+}
